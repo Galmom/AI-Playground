@@ -1,0 +1,756 @@
+RESUMEN DEL DIAGNOSTICO INTEL AI PLAYGROUND
+Fecha: 11/27/2026 13:14:04
+Informe original: C:\Users\lord_\OneDrive\Escritorio\Intel-AI-Playground-Diagnostico-20261127-130157.txt
+Coincidencias extraidas: 250
+----------------------------------------------
+
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 430: HistoryDetailEntry:
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 431: description: History entry with full prompt data
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 470: HistoryDetailResponse:
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 472: $ref: '#/components/schemas/HistoryDetailEntry'
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 474: Detailed execution history response for a specific prompt.
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 475: Returns a dictionary with prompt_id as key and full history data as value.
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 477: HistoryEntry:
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 478: description: History entry with prompt_id and execution data
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 520: HistoryManageRequest:
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 522: description: Request to manage history operations
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 525: description: If true, clear all history for the authenticated user
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 528: description: Array of job IDs to delete from history
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 533: HistoryResponse:
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 535: Execution history response with history array.
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 536: Returns an object with a "history" key containing an array of history entries.
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 539: history:
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 540: description: Array of history entries ordered by creation time (newest first)
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 542: $ref: '#/components/schemas/HistoryEntry'
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 545: - history
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 1517: description: Full workflow entity including metadata and version history.
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 2978: /api/history:
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 2986: Clear all history for the authenticated user or delete specific job IDs.
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 2987: Supports clearing all history or deleting specific job IDs.
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 2988: operationId: manageHistory
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\openapi.yaml
+Linea 2993: $ref: '#/components/schemas/HistoryManageRequest'
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\pyproject.toml
+Linea 109: "trimesh[easy]",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.github\workflows\backport_release.yaml
+Linea 60: # history of the checked-out ref but does not necessarily populate
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.github\workflows\backport_release.yaml
+Linea 181: echo "::error::Its first-parent history does not include ${LATEST_TAG_SHA}."
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.github\workflows\check-line-endings.yml
+Linea 15: fetch-depth: 0 # Fetch all history to compare changes
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.github\workflows\test-launch.yml
+Linea 47: retention-days: 30
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_frontend_package\static\assets\sorted-custom-node-map.json
+Linea 358: "TrimVideoLatent": 24,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_frontend_package\static\assets\sorted-custom-node-map.json
+Linea 948: "TrimAudioDuration": 6,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_frontend_package\static\assets\sorted-custom-node-map.json
+Linea 1054: "AudioTrim": 5,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_frontend_package\static\assets\sorted-custom-node-map.json
+Linea 1185: "ContextWindowsManual": 4,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_frontend_package\static\assets\sorted-custom-node-map.json
+Linea 1203: "StringTrim": 4,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_frontend_package\static\assets\sorted-custom-node-map.json
+Linea 1290: "ChatGPT compact _O": 3.5274697495702587,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_frontend_package\static\assets\sorted-custom-node-map.json
+Linea 1445: "WanContextWindowsManual": 3,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\api_hunyuan3d_retopo_uv.json
+Linea 542: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\api_meshy7_text_to_model.json
+Linea 490: "Anubis, jackal-headed god of the dead, full body, black obsidian body with gold trim, ornate ankh staff, stylized Egyptian mythology, low poly, t-pose",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\api_meshy7_text_to_model.json
+Linea 503: "prompt": "Anubis, jackal-headed god of the dead, full body, black obsidian body with gold trim, ornate ankh staff, stylized Egyptian mythology, low poly, t-pose",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\api_minimax_h3_t2v.json
+Linea 71: "Single continuous shot, 5 seconds, one take, no cuts. Cinematic oner, third-person chase camera, steadicam fluidity, photorealistic, ultra-high-definition, hyperdetailed, 35mm film quality, professional color grading, sharp focus, high detail texture, subtle film grain, depth of field mastery. Aspect ratio 16:9.A lone rider cuts through a violent arctic storm above a frozen fjord canyon. The rider is a compact figure in layered polar flight gear, frost-lined goggles, fur-lined collar, and a tor...
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\api_rodin3d_gen2_5_text_to_3d.json
+Linea 252: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.es.json
+Linea 4912: "description": "Control de vídeo multicondición con orientación de pose, profundidad y bordes. Tamaño compacto 5B para desarrollo experimental.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.es.json
+Linea 9927: "description": "Genere imágenes de alta calidad a partir de indicaciones de texto utilizando el compacto modelo Mage-Flow Turbo de 4B parámetros, produciendo una única salida de imagen sin ninguna entrada de archivo. Este flujo de trabajo admite la generación de resolución nativa de 512 a 2048 píxeles por lado en cualquier relación de aspecto, incluidas dimensiones extremas de 4:1. Ideal para visualización rápida de conceptos, generación de activos creativos y creación de prototipos de imágenes ...
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.es.json
+Linea 9961: "description": "Genere imágenes de alta resolución a partir de indicaciones de texto usando Mage-Flow, un modelo de difusión compacto de 4B parámetros que genera una sola imagen en resoluciones nativas de 512 a 2048 píxeles por lado. Ideal para visualización rápida de conceptos, generación de activos creativos e investigación en síntesis de imágenes controlada bajo presupuestos de cómputo limitados.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.fr.json
+Linea 4912: "description": "Contrôle vidéo multi-conditions avec guidage par pose, profondeur et contours. Taille compacte 5B pour le développement expérimental.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.fr.json
+Linea 9927: "description": "Générez des images de haute qualité à partir de prompts textuels en utilisant le modèle compact Mage-Flow Turbo à 4B paramètres, produisant une seule sortie d'image sans aucune entrée de fichier. Ce flux de travail prend en charge la génération en résolution native de 512 à 2048 pixels par côté à n'importe quel rapport d'aspect, y compris les dimensions extrêmes 4:1. Idéal pour la visualisation rapide de concepts, la génération d'actifs créatifs et le prototypage d'images à faibl...
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.fr.json
+Linea 9961: "description": "Générez des images haute résolution à partir de prompts textuels avec Mage-Flow, un modèle de diffusion compact de 4B paramètres qui produit une seule image aux résolutions natives de 512 à 2048 pixels par côté. Idéal pour la visualisation rapide de concepts, la génération d'actifs créatifs et la recherche en synthèse d'images contrôlée sous des budgets de calcul limités.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.json
+Linea 1783: "description": "Generate a reference-based video from a single input image using Seedance 2.0, producing native 4K output with 10-bit color depth and clean fine detail retention. The workflow takes 1 image and outputs 1 video. Ideal for high-resolution motion graphics, cinematic VFX shots requiring downstream grading, and professional video production where 4K finishing is essential.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.json
+Linea 4912: "description": "Multi-condition video control with pose, depth, and edge guidance. Compact 5B size for experimental development.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.json
+Linea 9927: "description": "Generate high-quality images from text prompts using the compact 4B-parameter Mage-Flow Turbo model, producing a single image output without any file inputs. This workflow supports native-resolution generation from 512 to 2048 pixels per side at any aspect ratio, including extreme 4:1 dimensions. Ideal for rapid concept visualization, creative asset generation, and low-latency image prototyping on modest hardware.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.json
+Linea 9961: "description": "Generate high-resolution images from text prompts using Mage-Flow, a compact 4B-parameter diffusion model that outputs a single image at native resolutions from 512 to 2048 pixels per side. Ideal for rapid concept visualization, creative asset generation, and research in controlled image synthesis under limited compute budgets.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.json
+Linea 16329: "description": "Generate detailed image descriptions and creative briefs using Kimi K3, a multimodal model with million-token context windows for unified text and image understanding. Input one image and a text prompt to produce nuanced visual analyses or batch descriptions. Ideal for streamlining multi-shot visual series, generating automated script prompts for node-based workflows, and iteratively refining creative concepts through image feedback.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.json
+Linea 19252: "description": "Run Lotus Depth in ComfyUI for zero-shot, efficient monocular depth estimation with high detail retention.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.mcp.json
+Linea 1102: "description": "Use Seedance 2.0 via API to generate a reference-based 4K video from a single image and text prompt, delivering native 10-bit output with cinematic motion and fine detail retention. The workflow inputs one reference image and one motion/style prompt, then outputs one animated video suitable for high-resolution VFX and professional production.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.mcp.json
+Linea 6673: "description": "Generate images from text prompts using the compact 4B-parameter Mage-Flow Turbo model in int8 precision. This workflow takes a single text prompt and produces one image output, supporting native resolutions from 512 to 2048 pixels per side at any aspect ratio. Ideal for rapid concept visualization and low-latency image generation.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.pt-BR.json
+Linea 4912: "description": "Controle de Vídeo multicondição com orientação de pose, profundidade e borda. Tamanho compacto 5B para desenvolvimento experimental.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.pt-BR.json
+Linea 9927: "description": "Gere imagens de alta qualidade a partir de prompts de texto usando o modelo compacto Mage-Flow Turbo de 4B parâmetros, produzindo uma única saída de imagem sem nenhuma entrada de arquivo. Este fluxo de trabalho suporta geração em resolução nativa de 512 a 2048 pixels por lado em qualquer proporção de aspecto, incluindo dimensões extremas de 4:1. Ideal para visualização rápida de conceitos, geração de ativos criativos e prototipagem de imagens de baixa latência em hardware modesto...
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\index.pt-BR.json
+Linea 9961: "description": "Gere imagens de alta resolução a partir de prompts de texto usando o Mage-Flow, um modelo de difusão compacto de 4B parâmetros que gera uma única imagem em resoluções nativas de 512 a 2048 pixels por lado. Ideal para visualização rápida de conceitos, geração de ativos criativos e pesquisa em síntese de imagens controlada sob orçamentos de computação limitados.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\llm_gemma4_text_gen.json
+Linea 355: "**Core Capabilities**\n\n[Gemma 4](https://huggingface.co/google/gemma-4-E2B-it) models handle a broad range of tasks across text, vision, and audio. Key capabilities include:\n\n+   **Thinking** – Built-in reasoning mode that lets the model think step-by-step before answering.\n+   **Long Context** – Context windows of up to 128K tokens (E2B/E4B) and 256K tokens (26B A4B/31B).\n+   **Image Understanding** – Object detection, Document/PDF parsing, screen and UI understanding, chart comprehensio...
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\template_image_speech_to_video.json
+Linea 3429: "type": "TrimAudioDuration",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\template_image_speech_to_video.json
+Linea 3478: "Node name for S&R": "TrimAudioDuration",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\utility_image_segment_sam3.json
+Linea 313: "Max tokens for this model is only 32, to separately prompt multiple subjects you can separate prompts with comma, and set the max amount of objects detected for each prompt with :N\n\nFor example above test prompt finds 2 cakes, one apron, 4 window panels\n\n```\neye:2, window panels:4\n```\n\n\n\n"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\utility_sdpose_multi_person_video.json
+Linea 1947: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\utility_sdpose_multi_person.json
+Linea 1669: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\utility_sdpose_ood_image_to_pose.json
+Linea 1064: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\utility_sdpose_ood_video_to_pose_map.json
+Linea 1185: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\utility_seedvr2_3b_int8_upscale_video.json
+Linea 28: "label": "trim_video",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\utility_seedvr2_3b_int8_upscale_video.json
+Linea 37: "label": "trim_start_time",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\utility_seedvr2_3b_int8_upscale_video.json
+Linea 267: "## SeedVR2\n\nOne-step video restoration / upscale (ICLR 2026). This workflow uses the **3B Int8** model for video upscaling.\n\n- Project: [SeedVR2](https://iceclear.github.io/projects/seedvr2/)\n- ComfyUI native support: [PR #14424](https://github.com/Comfy-Org/ComfyUI/pull/14424)\n\n### Subgraph parameters\n\n- **trim_video**: enable to cut a segment before upscaling\n- **trim_start_time / duration**: trim start (seconds) and length\n- **scale_multiplier**: upscale factor (default `2`)\n- **...
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\utility_seedvr2_3b_int8_upscale_video.json
+Linea 345: "label": "trim_video",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\utility_seedvr2_3b_int8_upscale_video.json
+Linea 358: "label": "trim_start_time",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\utility_video_segment_sam3.json
+Linea 85: "Max tokens for this model is only 32, to separately prompt multiple subjects you can separate prompts with comma, and set the max amount of objects detected for each prompt with :N\n\nFor example above test prompt finds 2 cakes, one apron, 4 window panels\n\n```\neye:2, window panels:4\n```\n\n\n\n"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\utility_video_segment_sam3.json
+Linea 777: "Max tokens for this model is only 32, to separately prompt multiple subjects you can separate prompts with comma, and set the max amount of objects detected for each prompt with :N\n\nFor example above test prompt finds 2 cakes, one apron, 4 window panels"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\utility_void_video_inpainting.json
+Linea 3063: "type": "TrimAudioDuration",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\utility_void_video_inpainting.json
+Linea 3113: "Node name for S&R": "TrimAudioDuration",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\utility_void_video_inpainting.json
+Linea 3767: "title": "Trim Audio",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_ltx2_3_i2v.json
+Linea 4809: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_ltx2_3_ia2v.json
+Linea 2900: "type": "TrimAudioDuration",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_ltx2_3_ia2v.json
+Linea 2958: "Node name for S&R": "TrimAudioDuration"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_ltx2_3_ia2v.json
+Linea 4904: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_ltx2_3_id_lora.json
+Linea 4737: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_ltx2_3_t2v.json
+Linea 4753: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_ltx2_5_i2v.json
+Linea 4457: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_ltx2_5_t2v.json
+Linea 3984: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_ltx2_canny_to_video.json
+Linea 7665: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_ltx2_depth_to_video.json
+Linea 8499: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_ltx2_i2v_distilled.json
+Linea 3466: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_ltx2_i2v_lora.json
+Linea 4350: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_ltx2_i2v.json
+Linea 3657: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_ltx2_t2v_distilled.json
+Linea 3125: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_ltx2_t2v.json
+Linea 3480: "trim_to_audio": false,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 104: "label": "enable_context_window",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 131: "label": "trim_duplicated_frame",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 1005: "label": "enable_context_window",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 1032: "label": "trim_duplicated_frame",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 1589: "label": "enable_context_window",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 1628: "label": "trim_duplicated_frame",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 2169: "type": "ContextWindowsManual",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 2202: "Node name for S&R": "ContextWindowsManual"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 2219: "context_length": 21,
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 2407: "localized_name": "trim_latent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 2408: "name": "trim_latent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 2415: "localized_name": "trim_image",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 2416: "name": "trim_image",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 3259: "type": "TrimVideoLatent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 3281: "localized_name": "trim_amount",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 3282: "name": "trim_amount",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 3285: "name": "trim_amount"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 3303: "Node name for S&R": "TrimVideoLatent"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 3309: "trim_amount": 0
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 3504: "title": "Context Windows & Cache",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 3552: "title": "Trim the duplicated first frame",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 5424: "label": "enable_context_window",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 5463: "label": "trim_duplicated_frame",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 6004: "type": "ContextWindowsManual",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2_distilled.json
+Linea 6037: "Node name for S&R": "ContextWindowsManual"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 104: "label": "enable_context_window",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 131: "label": "trim_duplicated_frame",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 351: "label": "enable_context_window",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 378: "label": "trim_duplicated_frame",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 1392: "label": "enable_context_window",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 1431: "label": "trim_duplicated_frame",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 2003: "type": "ContextWindowsManual",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 2034: "Node name for S&R": "ContextWindowsManual"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 2225: "localized_name": "trim_latent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 2226: "name": "trim_latent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 2233: "localized_name": "trim_image",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 2234: "name": "trim_image",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 2991: "type": "TrimVideoLatent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 3013: "localized_name": "trim_amount",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 3014: "name": "trim_amount",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 3017: "name": "trim_amount"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 3033: "Node name for S&R": "TrimVideoLatent"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 3215: "title": "Context Windows & Cache",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 3263: "title": "Trim the duplicated first frame",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 5104: "label": "enable_context_window",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 5143: "label": "trim_duplicated_frame",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 5715: "type": "ContextWindowsManual",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 5746: "Node name for S&R": "ContextWindowsManual"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 5937: "localized_name": "trim_latent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 5938: "name": "trim_latent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 5945: "localized_name": "trim_image",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 5946: "name": "trim_image",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 6703: "type": "TrimVideoLatent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_animate2.json
+Linea 6725: "localized_name": "trim_amount",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_dancer.json
+Linea 2116: "type": "TrimAudioDuration",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_dancer.json
+Linea 2158: "Node name for S&R": "TrimAudioDuration",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_dancer.json
+Linea 5465: "title": "Trim Audio",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_14B_ref2v.json
+Linea 279: "type": "TrimVideoLatent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_14B_ref2v.json
+Linea 300: "name": "trim_amount",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_14B_ref2v.json
+Linea 303: "name": "trim_amount"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_14B_ref2v.json
+Linea 318: "Node name for S&R": "TrimVideoLatent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_14B_ref2v.json
+Linea 1003: "name": "trim_latent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_14B_t2v.json
+Linea 187: "name": "trim_latent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_14B_t2v.json
+Linea 319: "type": "TrimVideoLatent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_14B_t2v.json
+Linea 340: "name": "trim_amount",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_14B_t2v.json
+Linea 343: "name": "trim_amount"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_14B_t2v.json
+Linea 358: "Node name for S&R": "TrimVideoLatent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_14B_v2v.json
+Linea 267: "type": "TrimVideoLatent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_14B_v2v.json
+Linea 288: "name": "trim_amount",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_14B_v2v.json
+Linea 291: "name": "trim_amount"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_14B_v2v.json
+Linea 308: "Node name for S&R": "TrimVideoLatent"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_14B_v2v.json
+Linea 650: "name": "trim_latent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_flf2v.json
+Linea 1575: "localized_name": "trim_latent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_flf2v.json
+Linea 1576: "name": "trim_latent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_flf2v.json
+Linea 2381: "type": "TrimVideoLatent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_flf2v.json
+Linea 2403: "localized_name": "trim_amount",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_flf2v.json
+Linea 2404: "name": "trim_amount",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_flf2v.json
+Linea 2407: "name": "trim_amount"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_flf2v.json
+Linea 2425: "Node name for S&R": "TrimVideoLatent"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_inpainting.json
+Linea 2256: "localized_name": "trim_latent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_inpainting.json
+Linea 2257: "name": "trim_latent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_inpainting.json
+Linea 2447: "type": "TrimVideoLatent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_inpainting.json
+Linea 2469: "localized_name": "trim_amount",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_inpainting.json
+Linea 2470: "name": "trim_amount",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_inpainting.json
+Linea 2473: "name": "trim_amount"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_inpainting.json
+Linea 2489: "Node name for S&R": "TrimVideoLatent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_inpainting.json
+Linea 2500: "trim_amount": true
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_outpainting.json
+Linea 288: "name": "trim_latent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_outpainting.json
+Linea 334: "type": "TrimVideoLatent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_outpainting.json
+Linea 355: "name": "trim_amount",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_outpainting.json
+Linea 358: "name": "trim_amount"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan_vace_outpainting.json
+Linea 373: "Node name for S&R": "TrimVideoLatent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan2_1_infinitetalk.json
+Linea 1874: "localized_name": "trim_image",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan2_1_infinitetalk.json
+Linea 1875: "name": "trim_image",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan2_1_infinitetalk.json
+Linea 3646: "localized_name": "trim_image",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan2_1_infinitetalk.json
+Linea 3647: "name": "trim_image",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan21_scail2_character_replacement_int8.json
+Linea 4154: "title": "Trim Frames from Video",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan21_scail2_character_replacement_int8.json
+Linea 7873: "title": "Trim Frames from Video",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan21_scail2_character_replacement.json
+Linea 4128: "title": "Trim Frames from Video",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\comfyui_workflow_templates_json\templates\video_wan21_scail2_character_replacement.json
+Linea 7833: "title": "Trim Frames from Video",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\filelock-4.3.1.dist-info\sboms\filelock.cdx.json
+Linea 432: "url": "https://github.com/ofek/hatch-vcs/blob/master/HISTORY.md",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\filelock-4.3.1.dist-info\sboms\filelock.cdx.json
+Linea 433: "comment": "Project-URL: History"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\filelock-4.3.1.dist-info\sboms\filelock.cdx.json
+Linea 722: "url": "https://hatch.pypa.io/dev/history/hatchling/",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\filelock-4.3.1.dist-info\sboms\filelock.cdx.json
+Linea 723: "comment": "Project-URL: History"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\filelock-4.3.1.dist-info\sboms\filelock.cdx.json
+Linea 6108: "url": "https://setuptools.pypa.io/en/stable/history.html",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\nh3-0.3.8.dist-info\sboms\nh3.cyclonedx.json
+Linea 1074: "description": "More compact and efficient implementations of the standard synchronization primitives.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\nh3-0.3.8.dist-info\sboms\nh3.cyclonedx.json
+Linea 2004: "description": "Compact buffer/string type for zero-copy parsing",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\platformdirs-4.14.8.dist-info\sboms\platformdirs.cdx.json
+Linea 432: "url": "https://github.com/ofek/hatch-vcs/blob/master/HISTORY.md",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\platformdirs-4.14.8.dist-info\sboms\platformdirs.cdx.json
+Linea 433: "comment": "Project-URL: History"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\platformdirs-4.14.8.dist-info\sboms\platformdirs.cdx.json
+Linea 722: "url": "https://hatch.pypa.io/dev/history/hatchling/",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\platformdirs-4.14.8.dist-info\sboms\platformdirs.cdx.json
+Linea 723: "comment": "Project-URL: History"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\platformdirs-4.14.8.dist-info\sboms\platformdirs.cdx.json
+Linea 6108: "url": "https://setuptools.pypa.io/en/stable/history.html",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\polars_runtime_32-2.2.0.dist-info\sboms\polars-runtime-32.cyclonedx.json
+Linea 2350: "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#compact_str@0.9.1",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\polars_runtime_32-2.2.0.dist-info\sboms\polars-runtime-32.cyclonedx.json
+Linea 2352: "name": "compact_str",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\polars_runtime_32-2.2.0.dist-info\sboms\polars-runtime-32.cyclonedx.json
+Linea 2367: "purl": "pkg:cargo/compact_str@0.9.1",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\polars_runtime_32-2.2.0.dist-info\sboms\polars-runtime-32.cyclonedx.json
+Linea 2371: "url": "https://github.com/ParkMyCar/compact_str"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\polars_runtime_32-2.2.0.dist-info\sboms\polars-runtime-32.cyclonedx.json
+Linea 2375: "url": "https://github.com/ParkMyCar/compact_str"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\polars_runtime_32-2.2.0.dist-info\sboms\polars-runtime-32.cyclonedx.json
+Linea 6173: "description": "More compact and efficient implementations of the standard synchronization primitives.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\polars_runtime_32-2.2.0.dist-info\sboms\polars-runtime-32.cyclonedx.json
+Linea 12024: "registry+https://github.com/rust-lang/crates.io-index#compact_str@0.9.1",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\polars_runtime_32-2.2.0.dist-info\sboms\polars-runtime-32.cyclonedx.json
+Linea 12364: "ref": "registry+https://github.com/rust-lang/crates.io-index#compact_str@0.9.1",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\tokenizers-0.23.3.dist-info\sboms\tokenizers-python.cyclonedx.json
+Linea 516: "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#compact_str@0.9.1",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\tokenizers-0.23.3.dist-info\sboms\tokenizers-python.cyclonedx.json
+Linea 518: "name": "compact_str",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\tokenizers-0.23.3.dist-info\sboms\tokenizers-python.cyclonedx.json
+Linea 533: "purl": "pkg:cargo/compact_str@0.9.1",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\tokenizers-0.23.3.dist-info\sboms\tokenizers-python.cyclonedx.json
+Linea 537: "url": "https://github.com/ParkMyCar/compact_str"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\tokenizers-0.23.3.dist-info\sboms\tokenizers-python.cyclonedx.json
+Linea 541: "url": "https://github.com/ParkMyCar/compact_str"
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\tokenizers-0.23.3.dist-info\sboms\tokenizers-python.cyclonedx.json
+Linea 4058: "registry+https://github.com/rust-lang/crates.io-index#compact_str@0.9.1",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\tokenizers-0.23.3.dist-info\sboms\tokenizers-python.cyclonedx.json
+Linea 4169: "ref": "registry+https://github.com/rust-lang/crates.io-index#compact_str@0.9.1",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\torchgen\packaged\ATen\native\native_functions.yaml
+Linea 7129: # mark these methods as view ops to support autograd history tracking.
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\torchgen\packaged\autograd\derivatives.yaml
+Linea 173: #           marked as differentiable views and created with allow_rebase_history=false.
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\trimesh\resources\schema\primitive\box.schema.json
+Linea 2: "$id": "https://github.com/mikedh/trimesh/blob/main/trimesh/resources/schema/primitive/box.schema.json",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\trimesh\resources\schema\primitive\capsule.schema.json
+Linea 2: "$id": "https://github.com/mikedh/trimesh/blob/main/trimesh/resources/schema/primitive/capsule.schema.json",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\trimesh\resources\schema\primitive\cylinder.schema.json
+Linea 2: "$id": "https://github.com/mikedh/trimesh/blob/main/trimesh/resources/schema/primitive/cylinder.schema.json",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\trimesh\resources\schema\primitive\extrusion.schema.json
+Linea 2: "$id": "https://github.com/mikedh/trimesh/blob/main/trimesh/resources/schema/primitive/extrusion.schema.json",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\trimesh\resources\schema\primitive\primitive.schema.json
+Linea 2: "$id": "https://github.com/mikedh/trimesh/blob/main/trimesh/resources/schema/primitive/primitive.schema.json",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\trimesh\resources\schema\primitive\scenegraph.schema.json
+Linea 2: "$id": "https://github.com/mikedh/trimesh/blob/main/trimesh/resources/schema/primitive/scenegraph.schema.json",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\trimesh\resources\schema\primitive\sphere.schema.json
+Linea 2: "$id": "https://github.com/mikedh/trimesh/blob/main/trimesh/resources/schema/primitive/sphere.schema.json",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\trimesh\resources\schema\primitive\transform.schema.json
+Linea 2: "$id": "https://github.com/mikedh/trimesh/blob/main/trimesh/resources/schema/primitive/transform.schema.json",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\trimesh\resources\schema\primitive\trimesh.schema.json
+Linea 2: "$id": "https://github.com/mikedh/trimesh/blob/main/trimesh/resources/schema/primitive/trimesh.schema.json",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\trimesh\resources\schema\primitive\trimesh.schema.json
+Linea 19: "pattern": "(^trimesh$)",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\trimesh\resources\schema\primitive\wkt.polygon.schema.json
+Linea 2: "$id": "https://github.com/mikedh/trimesh/blob/main/trimesh/resources/schema/primitive/wkt.polygon.schema.json",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\trimesh\resources\templates\dxf.json
+Linea 9: "header": "999\ntrimesh\n0\nSECTION\n2\nHEADER\n9\n$ACADVER\n1\nAC1014\n9\n$DWGCODEPAGE\n3\nANSI_1252\n9\n$INSBASE\n10\n0\n20\n0\n30\n0\n9\n$EXTMIN\n10\n{EXTMIN_X:0.12g}\n20\n{EXTMIN_Y:0.12g}\n30\n{EXTMIN_Z:0.12g}\n9\n$EXTMAX\n10\n{EXTMAX_X:0.12g}\n20\n{EXTMAX_Y:0.12g}\n30\n{EXTMAX_Z:0.12g}\n9\n$LIMMIN\n10\n0\n20\n0\n9\n$LIMMAX\n10\n12\n20\n9\n9\n$ORTHOMODE\n70\n0\n9\n$REGENMODE\n70\n1\n9\n$FILLMODE\n70\n1\n9\n$QTEXTMODE\n70\n0\n9\n$MIRRTEXT\n70\n1\n9\n$LTSCALE\n40\n1\n9\n$ATTMODE\n70\n1\n9\n$TE...
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\trimesh\resources\templates\ply.json
+Linea 7: "intro": "ply\nformat $encoding 1.0\ncomment https://github.com/mikedh/trimesh\n",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\ultralytics\cfg\datasets\ImageNet.yaml
+Linea 891: 871: trimaran
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\ultralytics\cfg\datasets\ImageNet.yaml
+Linea 1894: n04483307: trimaran
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\ultralytics\cfg\trackers\fasttrack.yaml
+Linea 17: reset_velocity_offset_occ: 5 # (int) History frames back to restore KF velocity on occlusion onset
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\ultralytics\cfg\trackers\fasttrack.yaml
+Linea 18: reset_pos_offset_occ: 3 # (int) History frames back to restore KF position on occlusion onset
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\ultralytics\cfg\trackers\tracktrack.yaml
+Linea 29: min_track_len: 3 # (int) Minimum history length before track is confirmed
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\.venv\Lib\site-packages\uv-0.13.10.dist-info\sboms\uv.cyclonedx.json
+Linea 10086: "description": "More compact and efficient implementations of the standard synchronization primitives.",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\blueprints\Character Replacement (SCAIL-2 Base).json
+Linea 3464: "title": "Trim Frames from Video",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\blueprints\Character Replacement (SCAIL-2 Extend).json
+Linea 3684: "title": "Trim Frames from Video",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\blueprints\Get Any Video Frame.json
+Linea 471: "description": "Extracts one image frame from a video at a chosen index, with optional trim and FPS control."
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\blueprints\Video Face Detection (Mediapipe).json
+Linea 27: "label": "trim_audio",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\blueprints\Video Face Detection (Mediapipe).json
+Linea 265: "label": "trim_audio",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\blueprints\Video Inpaint (VOID).json
+Linea 2565: "type": "TrimAudioDuration",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\blueprints\Video Inpaint (VOID).json
+Linea 2615: "Node name for S&R": "TrimAudioDuration",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\blueprints\Video Inpaint (VOID).json
+Linea 3133: "title": "Trim Audio",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\blueprints\Video Inpainting (Wan2.1 VACE).json
+Linea 1621: "localized_name": "trim_latent",
+
+ARCHIVO: C:\Users\lord_\AppData\Local\Programs\AI Playground\resources\ComfyUI\blueprints\Video Inpainting (Wan2.1 VACE).json
+Linea 1622: "name": "trim_latent",
