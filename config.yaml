@@ -1,0 +1,211 @@
+OPENAI_HOST: http://127.0.0.1:8080
+OPENAI_BASE_PATH: v1/chat/completions
+GOOSE_MODE: smart_approve
+GOOSE_MAX_TURNS: 100
+GOOSE_TELEMETRY_ENABLED: false
+extensions:
+  developer:
+    enabled: true
+    type: builtin
+    name: developer
+    description: Write and edit files, and execute shell commands
+    display_name: Developer
+    timeout: null
+    bundled: true
+  engram:
+    enabled: true
+    type: stdio
+    name: engram
+    display_name: Engram
+    cmd: C:\Users\lord_\AppData\Local\engram\bin\engram.exe
+    args:
+    - mcp
+    timeout: 300
+    envs: {}
+  scheduler:
+    enabled: true
+    type: platform
+    name: scheduler
+    description: Create and manage scheduled recipe execution
+    display_name: Scheduler
+    bundled: true
+  analyze:
+    enabled: true
+    type: platform
+    name: analyze
+    description: 'Analyze code structure with tree-sitter: directory overviews, file details, symbol call graphs'
+    display_name: Analyze
+    bundled: true
+  code_execution:
+    enabled: false
+    type: platform
+    name: code_execution
+    description: Goose will make extension calls through code execution, saving tokens
+    display_name: Code Mode
+    bundled: true
+  extensionmanager:
+    enabled: false
+    type: platform
+    name: Extension Manager
+    description: Enable extension management tools for discovering, enabling, and disabling extensions
+    display_name: Extension Manager
+    bundled: true
+  summarize:
+    enabled: false
+    type: platform
+    name: summarize
+    description: Load files/directories and get an LLM summary in a single call
+    display_name: Summarize
+    bundled: true
+  chatrecall:
+    enabled: false
+    type: platform
+    name: chatrecall
+    description: Search past conversations and load session summaries for contextual memory
+    display_name: Chat Recall
+    bundled: true
+  summon:
+    enabled: false
+    type: platform
+    name: summon
+    description: Load knowledge and delegate tasks to subagents
+    display_name: Summon
+    bundled: true
+  apps:
+    enabled: false
+    type: platform
+    name: apps
+    description: Create and manage custom Goose apps through chat. Apps are HTML/CSS/JavaScript and run in sandboxed windows.
+    display_name: Apps
+    bundled: true
+  todo:
+    enabled: true
+    type: platform
+    name: todo
+    description: Enable a todo list for goose so it can keep track of what it is doing
+    display_name: Todo
+    bundled: true
+  tom:
+    enabled: true
+    type: platform
+    name: tom
+    description: Inject custom context into every turn via GOOSE_MOIM_MESSAGE_TEXT and GOOSE_MOIM_MESSAGE_FILE environment variables
+    display_name: Top Of Mind
+    bundled: true
+  computercontroller:
+    enabled: false
+    type: builtin
+    name: computercontroller
+    description: General computer control tools that don't require you to be a developer or engineer.
+    display_name: Computer Controller
+    timeout: 300
+    bundled: true
+  autovisualiser:
+    enabled: false
+    type: builtin
+    name: autovisualiser
+    description: Data visualization and UI generation tools
+    display_name: Auto Visualiser
+    timeout: 300
+    bundled: true
+  memory:
+    enabled: false
+    type: builtin
+    name: memory
+    description: Teach goose your preferences as you go.
+    display_name: Memory
+    timeout: 300
+    bundled: true
+  tutorial:
+    enabled: false
+    type: builtin
+    name: tutorial
+    description: Access interactive tutorials and guides
+    display_name: Tutorial
+    timeout: 300
+    bundled: true
+  context7:
+    enabled: true
+    type: stdio
+    name: Context7
+    description: Use up-to-date code and docs
+    cmd: npx
+    args:
+    - -y
+    - '@upstash/context7-mcp'
+    envs: {}
+    env_keys: []
+    timeout: 300
+    cwd: null
+    bundled: null
+  fetch:
+    enabled: false
+    type: stdio
+    name: Fetch
+    description: Web content fetching and processing capabilities
+    cmd: uvx
+    args:
+    - mcp-server-fetch
+    envs: {}
+    env_keys: []
+    timeout: 300
+    cwd: null
+    bundled: null
+  playwright:
+    enabled: false
+    type: stdio
+    name: Playwright
+    description: Interact with web pages through structured accessibility snapshots using Playwright
+    cmd: npx
+    args:
+    - '@playwright/mcp@latest'
+    envs: {}
+    env_keys: []
+    timeout: 300
+    cwd: null
+    bundled: null
+  chromedevtools:
+    enabled: false
+    type: stdio
+    name: Chrome DevTools
+    description: Control and inspect a live Chrome browser
+    cmd: npx
+    args:
+    - -y
+    - chrome-devtools-mcp@latest
+    envs: {}
+    env_keys: []
+    timeout: 300
+    cwd: null
+    bundled: null
+  repomix:
+    enabled: false
+    type: stdio
+    name: Repomix
+    description: Repository analysis and code organization
+    cmd: npx
+    args:
+    - -y
+    - repomix
+    - --mcp
+    envs: {}
+    env_keys: []
+    timeout: 300
+    cwd: null
+    bundled: null
+providers:
+  openai:
+    enabled: true
+    model: C:\AI\llama-cpp-sycl\Mellum2.1-12B-A2.5B-Thinking-Q4_K_M.gguf
+    configured: true
+active_provider: openai
+plugins:
+  C:\Users\lord_\.agents\plugins\goose-loop-guard.backup-20261125-204851:
+    enabled: true
+  C:\Users\lord_\.agents\plugins\goose-loop-guard.backup-20261125-204136:
+    enabled: true
+  C:\Users\lord_\.agents\plugins\goose-loop-guard.backup-20261125-203814:
+    enabled: true
+  C:\Users\lord_\.agents\plugins\goose-loop-guard:
+    enabled: false
+GOOSE_AUTO_COMPACT_TOKEN_LIMIT: 225000
